@@ -9,6 +9,12 @@ Ubah baris pada masing-masing file di atas menjadi:
 
 <marquee style="font-family: Oswald" onmouseover="this.stop()" onmouseout="this.start()"><?= $teks_berjalan?></marquee>
 
+atau
+
+<marquee style="font-family: Oswald" onmouseover="this.stop()" onmouseout="this.start()"><?php foreach($teks_berjalan AS $isi) {?><?php echo $isi?><?php }?></marquee>
+
+Pilih salah satu script tersebut untuk dicoba ke 2 file di atas.
+
 Demikian, semoga mambantu.
 
 Terima kasih.
