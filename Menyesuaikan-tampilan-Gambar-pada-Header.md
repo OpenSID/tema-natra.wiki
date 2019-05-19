@@ -1,10 +1,13 @@
-Tema natra memiliki 2 jenis file header yang tersedia di folder /desa/themes/natra/partials. 2 file tersebut diantaranya:
+Tema natra memiliki 2 jenis file header yang tersedia di folder /desa/themes/natra/partials.
+2 file tersebut diantaranya:
 
 - file pertama header.php adalah jenis header dengan tampilan yang mengambil gambar dari setiap artikel yang dijadikan slide, dengan ukuran default adalah width 100% dan height 300px. Anda dapat menyesuaikan ukuran lebar gambar dengan mengedit script /natra/layouts/slider.php baris ke 11.
 
 - file kedua header2.php adalah jenis header dengan tampilan yang mengambil gambar dari folder /natra/images. Secara default gambar yang tersedia pada slide ini ada dua, namun anda dapat memodifikasi script /natra/partials/header2.php baris 41 sampai dengan baris 44. tiga baris itu dapat dimanfaatkan untuk menambah maupun mengurangi tampilan gambar yang muncul di header dengan sumber URL gambar keinginan anda.
 
 Jadi, dengan adanya 2 file header yang disediakan diharapkan dapat menyesuaikan keinginan pengguna dalam menampilkan gambar pada slide halaman website. Pilih gambar dari artikel atau pilih gambar tersendiri yang sudah disiapkan.
+
+Anda dapat edit file /desa/themes/natra/template.php baris 17 dan sesuaikan nama file tersebut apakah ingin menggunakan header.php atau header2.php
 
 Demikian, semoga bermanfaat.
 
