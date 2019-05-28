@@ -7,7 +7,7 @@ Tema natra memiliki 2 jenis file header yang tersedia di folder /desa/themes/nat
 
 Jadi, dengan adanya 2 file header yang disediakan diharapkan dapat menyesuaikan keinginan pengguna dalam menampilkan gambar pada slide halaman website. Pilih gambar dari artikel atau pilih gambar tersendiri yang sudah disiapkan.
 
-Anda dapat edit file /desa/themes/natra/template.php baris 17 dan sesuaikan nama file tersebut apakah ingin menggunakan header.php atau header2.php
+Jika Anda tertarik pada penerapan gambar tersendiri sebagai header, Anda dapat rename file header2.php menjadi header.php yang ada di folder /desa/themes/natra/partials/
 
 Demikian, semoga bermanfaat.
 
