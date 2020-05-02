@@ -13,5 +13,5 @@ Sisipkan baris berikut ke dalam file desa/config/config.php
 > $config['covid_provinsi'] = 62; // kode provinsi 62 untuk menampilkan data Kalimantan Tengah.
 
 * Untuk menampilkan Statistik Provinsi: 
-> $config['covid_negara'] = 89; // kode negara 89 untuk menampilkan data Indonesia.
+> $config['covid_negara'] = 90; // kode negara 90 untuk menampilkan data Indonesia.
 
