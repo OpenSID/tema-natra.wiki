@@ -1,6 +1,6 @@
 Saat ini Tema Natra dapat menampilkan statistik Negara maupun Provinsi sesuai keinginan.
 
-Silakan update Tema Natra per 09/04/2020 20:20 WIB
+Silakan update Tema Natra per 15/05/2020 17:00 WIB
 
 Sisipkan baris berikut ke dalam file desa/config/config.php
 * Untuk menampilkan Kolom Statistik Negara & Provinsi: 
