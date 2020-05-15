@@ -3,15 +3,14 @@ Saat ini Tema Natra dapat menampilkan statistik Negara maupun Provinsi sesuai ke
 Silakan update Tema Natra per 09/04/2020 20:20 WIB
 
 Sisipkan baris berikut ke dalam file desa/config/config.php
-* Untuk menampilkan Status COVID-19 di Desa: 
-> $config['covid_desa'] = 1;
-
 * Untuk menampilkan Kolom Statistik Negara & Provinsi: 
 > $config['covid_data'] = 1;
 
-* Untuk menampilkan Statistik Negara: 
-> $config['covid_provinsi'] = 62; // kode provinsi 62 untuk menampilkan data Kalimantan Tengah.
-
 * Untuk menampilkan Statistik Provinsi: 
-> $config['covid_negara'] = 90; // kode negara 90 untuk menampilkan data Indonesia.
+> $config['negara_covid'] = 1; // kode negara 90 untuk menampilkan data Indonesia.
 
+* Untuk menampilkan Statistik Negara: 
+> $config['provinsi_covid'] = 62; // kode provinsi 62 untuk menampilkan data Kalimantan Tengah.
+
+* Untuk menampilkan Status COVID-19 di Desa: 
+> $config['covid_desa'] = 1;
